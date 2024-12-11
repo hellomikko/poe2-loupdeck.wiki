@@ -6,7 +6,7 @@ You can also add more if you would like as well. Unlimited pages and more. Custo
 Below, are my preferred keybinds, however, you can change them, refer back too the top if your confused. Or if you have questions, feel free to pop in our Discord Server for help. https://discord.gg/xxtE98gRe6
 
 
-|     |     |
+| My Preference    | Keybinds    |
 | --- | --- |
 | **Use Flask in Slot 1** | 1   |
 | **Use Flask in Slot 2** | 2   |
