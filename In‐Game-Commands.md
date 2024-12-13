@@ -1,6 +1,6 @@
-While in game, you can set your Keybinds up like how I have mine, you dont have to use all of these below if you prefer for the beginners, using Loupdeck with Path of Exile 2.
+While in game, you can set your Keybinds up like how I have mine, you dont have to use all of these below if you prefer for the beginners, using Loupedeck with Path of Exile 2.
 
-For the advanced users that knows their way around LoupDeck Software itself, if you prefer to retain your own keybinds, you can edit the LoupDeck Software and swap too the profile if its not already on it, than in the software itself, click on any of the buttons. There you will be able to change the Keybinds to your own that matches in-game's keybinds.
+For the advanced users that knows their way around LoupeDeck Software itself, if you prefer to retain your own keybinds, you can edit the LoupeDeck Software and swap too the profile if its not already on it, than in the software itself, click on any of the buttons. There you will be able to change the Keybinds to your own that matches in-game's keybinds.
 You can also add more if you would like as well. Unlimited pages and more. Customize to your heart desires!!
 
 Below, are my preferred keybinds, however, you can change them, refer back too the top if your confused. Or if you have questions, feel free to pop in our Discord Server for help. https://discord.gg/xxtE98gRe6
