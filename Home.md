@@ -1,4 +1,4 @@
-Welcome to the poe2-loupdeck wiki!
+Welcome to the poe2-loupedeck wiki!
 
 ![image](https://github.com/user-attachments/assets/15c84604-5b87-4c34-8b29-36c610a9aadd)
 
